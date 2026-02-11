@@ -6,7 +6,7 @@ This project focuses on correctness, predictability, and maintainable architectu
 
 ---
 
-## ✨ Features
+##  Features
 
 ### Project List
 - Displays project name, client, and current status
@@ -28,7 +28,7 @@ This project focuses on correctness, predictability, and maintainable architectu
 
 ---
 
-## 🧠 Architecture Decisions
+##  Architecture Decisions
 
 ### Routing
 Uses **Expo Router** with file-based navigation.
@@ -79,7 +79,7 @@ This prevents:
 
 ---
 
-## 🚀 Running the App
+##  Running the App
 
 ### Prerequisites
 - Node.js
@@ -92,7 +92,9 @@ This prevents:
 ```bash
 npm install
 
+## to tun 
 
+use : npm start
 
 Edge Cases Covered
 
@@ -115,7 +117,7 @@ Updating Status
 
 Status updates are optimistic and immediately reflected in the UI via shared context state.
 
-📌 Trade-offs & Simplifications
+ Trade-offs & Simplifications
 
 To keep the assignment focused:
 
@@ -142,3 +144,35 @@ Offline persistence
 Unit tests
 
 Better accessibility support
+
+---
+
+##  AI Usage Disclosure
+
+I have used chatgpt as a AI tool during development to speed up setup, validate architectural choices, and help resolve TypeScript and routing issues.
+
+
+### Where AI helped
+- Initial project structure and folder organization
+- Converting navigation from React Navigation to Expo Router
+- Creating typed models and improving strict TypeScript usage
+- Designing the global state approach using React Context
+- Suggesting patterns for loading, error, and empty states
+
+### What I modified or rejected
+- Simplified navigation by removing unnecessary tab layouts from the default Expo template
+- Adjusted examples to fit assignment constraints (no heavy UI libraries)
+- Refactored suggested code to ensure shared state between screens
+- Tightened types and removed any `any` usage
+
+### What I fully understand
+- How routing works via the file system
+- How parameters are passed and read in detail screens
+- Why global state is required for cross-screen updates
+- How filtering and searching derive from the original dataset
+- How loading/error states drive conditional rendering
+
+### What I would review further with more time
+- Advanced caching strategies
+- Persisting updates to a real backend
+- Performance optimizations for large lists
